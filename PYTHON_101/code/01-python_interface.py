@@ -1,8 +1,8 @@
-''' Toulouse Business School MSc AIBA
-
+'''
+Toulouse Business School MSc AIBA
 Course: Python for Data Science
-Author: Dr. Samia Drappeau
-Version: v1.0
+Author: Dr. Samia Drappeau - Updated by Dr. Nicolas Vannson
+Version: v1.1
 '''
 
 # This file is a Python script

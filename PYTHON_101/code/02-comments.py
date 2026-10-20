@@ -1,8 +1,8 @@
-''' Toulouse Business School MSc AIBA
-
+'''
+Toulouse Business School MSc AIBA
 Course: Python for Data Science
-Author: Dr. Samia Drappeau
-Version: v1.0
+Author: Dr. Samia Drappeau - Updated by Dr. Nicolas Vannson
+Version: v1.1
 '''
 
 # This is a Comment
@@ -10,7 +10,7 @@ Version: v1.0
 # can understand what your code is about.
 
 """
-EXERCICE
+EXERCISE
 ---
 Above the `compute = 5/18`, add the comment `# Division`
 """
@@ -24,3 +24,4 @@ won't work
 ###
 compute = 5/18
 print(compute)
+

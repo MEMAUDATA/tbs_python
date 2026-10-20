@@ -9,7 +9,7 @@ This repo contains two folders :
 * Python 101 is mainly an introduction to python.
 * Python 102 focuses on data visualisation, database connection and small wab application.
 
-This repo wil also contains both courses in pdf.
+This repo wil also contains all courses in pdf.
 
 
 

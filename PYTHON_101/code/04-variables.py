@@ -1,24 +1,24 @@
-''' Toulouse Business School MSc AIBA
-
+'''
+Toulouse Business School MSc AIBA
 Course: Python for Data Science
-Author: Dr. Samia Drappeau
-Version: v1.0
+Author: Dr. Samia Drappeau - Updated by Dr. Nicolas Vannson
+Version: v1.1
 '''
 
 """
-EXERCICE 1
+EXERCISE 1
 ---
 - Create a variable savings with the value `100`.
 - Check out this variable by typing `print(savings)` in the script.
 """
 
 # Create a variable savings
-savings = 100
+
 # Print out savings
-print(savings)
+
 
 """
-EXERCICE 2
+EXERCISE 2
 ---
 - Create a variable growth_multiplier, equal to `1.1`.
 - Create a variable, `result`, equal to the amount of money you saved after 7 years.
@@ -32,7 +32,7 @@ EXERCICE 2
 # Print out result
 
 """
-EXERCICE 3
+EXERCISE 3
 ---
 - Create a new string, `desc`, with the value "compound interest".
 - Create a new boolean, `profitable`, with the value True.

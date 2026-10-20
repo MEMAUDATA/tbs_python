@@ -1,12 +1,12 @@
-''' Toulouse Business School MSc AIBA
-
+'''
+Toulouse Business School MSc AIBA
 Course: Python for Data Science
-Author: Dr. Samia Drappeau
-Version: v1.0
+Author: Dr. Samia Drappeau - Updated by Dr. Nicolas Vannson
+Version: v1.1
 '''
 
 """
-EXERCICE 1
+EXERCISE 1
 ---
 - Complete the function header by adding the appropriate function name, shout.
 - In the function body, concatenate the string, 'congratulations' with another string, '!!!'. Assign the result to shout_word.
@@ -17,7 +17,7 @@ EXERCICE 1
 def ____():
     """Print a string with three exclamation marks"""
     # Concatenate the strings: shout_word
-    
+
 
     # Print shout_word
     print(____)
@@ -26,7 +26,7 @@ def ____():
 
 
 """
-EXERCICE 2
+EXERCISE 2
 ---
 - Complete the function header by adding the parameter name, word.
 - Assign the result of concatenating word with '!!!' to shout_word.
@@ -46,18 +46,18 @@ def shout(____):
 
 
 """
-EXERCICE 3
+EXERCISE 3
 ---
 - In the function body, concatenate the string in word with '!!!' and assign to shout_word.
 - Replace the print() statement with the appropriate return statement.
 - Call the shout() function, passing to it the string, 'congratulations', and assigning the call to the variable, yell.
 - To check if yell contains the value returned by shout(), print the value of yell.
 """
-# Define shout with the parameter, word
+# Given: shout() with the parameter word
 def shout(word):
     """Return a string with three exclamation marks"""
     # Concatenate the strings: shout_word
-    
+
 
     # Replace print with return
     print(shout_word)

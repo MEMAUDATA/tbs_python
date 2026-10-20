@@ -1,20 +1,20 @@
-''' Toulouse Business School MSc AIBA
-
+'''
+Toulouse Business School MSc AIBA
 Course: Python for Data Science
-Author: Dr. Samia Drappeau
-Version: v1.0
+Author: Dr. Samia Drappeau - Updated by Dr. Nicolas Vannson
+Version: v1.1
 '''
 
 """
-EXERCICE 1
+EXERCISE 1
 ---
 - Extract the drives_right column as a Pandas Series and store it as dr.
 - Use dr, a boolean Series, to subset the cars DataFrame. Store the resulting selection in sel.
-- Print sel, and assert that drives_right is True for all observations.
+- Print sel, and check that drives_right is True for all observations.
 """
-# Import cars data
+# Given: import cars data (cars.csv must be in the same folder as this script)
 import pandas as pd
-cars = pd.read_csv('./cars.csv', index_col = 0) # ADAPT THE PATH TO YOURS
+cars = pd.read_csv('cars.csv', index_col=0)
 
 # Extract drives_right column as Series: dr
 
@@ -26,7 +26,7 @@ cars = pd.read_csv('./cars.csv', index_col = 0) # ADAPT THE PATH TO YOURS
 
 
 """
-EXERCICE 2
+EXERCISE 2
 ---
 - Convert the code to a one-liner that calculates the variable sel as before.
 """
@@ -39,7 +39,7 @@ print(sel)
 
 
 """
-EXERCICE 3
+EXERCISE 3
 ---
 - Select the cars_per_cap column from cars as a Pandas Series and store it as cpc.
 - Use cpc in combination with a comparison operator and 500. You want to end up with a boolean Series that's True if the corresponding country has a cars_per_cap of more than 500 and False otherwise. Store this boolean Series as many_cars.
@@ -57,10 +57,10 @@ EXERCICE 3
 
 
 """
-EXERCICE 4
+EXERCISE 4
 ---
-- Use the code sample provided to create a DataFrame medium, that includes all the observations of cars that have a cars_per_cap between 100 and 500.
-Print out medium.
+- Create a DataFrame medium that includes all the observations of cars that have a cars_per_cap between 100 and 500. Hint: combine two comparisons with np.logical_and(), for example np.logical_and(cpc > 100, cpc < 500).
+- Print out medium.
 """
 # Import numpy, you'll need this
 
@@ -69,4 +69,3 @@ Print out medium.
 
 
 # Print medium
-

@@ -2,3 +2,9 @@ pandas
 numpy
 matplotlib
 seaborn
+streamlit
+sqlalchemy
+flask
+requests
+pylint
+autopep8

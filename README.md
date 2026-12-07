@@ -2,38 +2,45 @@
 
 Nicolas Vannson, PhD
 
-Toulouse, October,2026
+Toulouse, October 2026
 
-This repo contains two folders : 
+This repo contains two folders:
 
-* Python 101 is mainly an introduction to python.
-* Python 102 focuses on data visualisation, database connection and small wab application.
+* PYTHON_101 is an introduction to Python.
+* PYTHON_102 covers data visualisation, SQL databases, a small web application
+  (Streamlit), a REST API (Flask) and a pre-trained model (Hugging Face).
 
-This repo wil also contains all courses in pdf.
+This repo will also contain all the courses in PDF.
 
+## Getting started & prerequisites
 
+Please complete the following steps before the first class:
 
-###  Getting Started & Prerequisites
+1. **Install an IDE**: download and install [Visual Studio Code](https://code.visualstudio.com).
+2. **Install Python**: download Python [VERSION TO FILL] from [python.org](https://www.python.org/downloads/).
+   *⚠️ **Windows users:** check the box **"Add python.exe to PATH"** at the bottom of the installer window before clicking "Install Now".*
+3. **Install the Python extension**: in VS Code, open the Extensions tab (`Ctrl+Shift+X` or `Cmd+Shift+X`), search for **Python** (by Microsoft) and click Install.
+4. **Install [Git](https://git-scm.com/downloads)** and check it with `git --version` in a terminal.
+5. **Clone this repo**: `git clone https://github.com/MEMAUDATA/tbs_python.git`
+6. **Create and activate a virtual environment** in the `tbs_python` folder:
+   * macOS: `python3 -m venv .venv` then `source .venv/bin/activate`
+   * Windows: `py -m venv .venv` then `.venv\Scripts\Activate.ps1`
 
-To follow this course, you need to set up your coding environment. Please complete the following steps before the first class:
+   `(.venv)` must appear at the beginning of the terminal line.
+7. **Install the packages** (with the virtual environment activated, in the `tbs_python` folder):
+   * `pip install -r requirements.txt`
+   * `pip install -r requirements_model.txt` (needed for the last exercise of PYTHON_102: large download, do it before day 3)
+8. **Check your installation**: create a file `hello.py` containing `print("Hello world!")`,
+   save it and click the play button (top right). You should see `Hello world!` in the terminal.
 
-1.  **Install an IDE**: Download and install [Visual Studio Code (VS Code)](https://visualstudio.com).
-2.  **Install Python**: Download the latest stable version from [python.org](https://python.org). 
-    *   *⚠️ **Windows Users:** Make sure to check the box **"Add python.exe to PATH"** at the bottom of the installer window before clicking "Install Now".*
-3.  **Install the Python Extension**: Open VS Code, go to the Extensions tab (`Ctrl+Shift+X` or `Cmd+Shift+X`), search for **Python** (by Microsoft), and click Install.
-4. Create a small ***hello.py*** script with the following command : `print("Hello world!")`. Save the file and press the play button ( top right corner) to run the script. You should see Hello world! in the terminal. 
+## License & terms of use
 
+Two licenses apply, depending on the type of file:
 
+* **Code & exercises (`.py`, `.ipynb`)**: [MIT License](LICENSE). You are free to reuse, modify and distribute the code, provided the copyright notice is included.
+* **Course materials (`.ppt`, `.pdf`, docs)**: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+  * **Attribution (BY):** credit *Nicolas Vannson, PhD* if you share or reference these materials.
+  * **NonCommercial (NC):** no commercial use or resale.
+  * **ShareAlike (SA):** if you remix or build upon the material, distribute your contributions under the same license.
 
-### License & Terms of Use
-
-This repository uses a dual-licensing model to separate the code exercises from the academic teaching materials:
-
-*   **Code & Exercises (`.py`, `.ipynb`):** All software, scripts, and code configurations in this repository are licensed under the **MIT License**. You are free to reuse, modify, and distribute the code for your own personal or professional projects, provided the original copyright notice is included.
-*   **Course Materials (`.ppt`, `.pdf`, docs):** All lecture slides, presentations, and explanatory documents are licensed under a **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)**. 
-
-### What the CC BY-NC-SA 4.0 license means for you:
-*   **Attribution (BY):** You must give appropriate credit (*Nicolas Vannson, PhD*) if you share or reference these materials.
-*   **NonCommercial (NC):** You may not use these materials for commercial purposes or resale.
-*   **ShareAlike (SA):** If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
-Utilisez le code avec précaution.
+Third-party images and data keep their own licenses.
